@@ -170,5 +170,6 @@ source <(fzf --zsh)
 export BASH_ENV=~/.bash_aliases
 
 alias vim="nvim"
+alias nd="nvim -c DiffviewOpen"
 
 export HF_HOME=/bigdata/dl-data/huggingface/
